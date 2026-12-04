@@ -1,15 +1,15 @@
-# Agents with LangChain
+# langchain-langgraph-agents
 
 My notes and code from learning to build AI agents with LangChain.
 
-This project is based on the Udemy course **[LangChain & LangGraph AI Engineer: Agents, Agentic RAG & MCP](https://www.udemy.com/)** by **Eden Marco**.
+This project is based on the Udemy course **[LangChain &amp; LangGraph AI Engineer: Agents, Agentic RAG &amp; MCP](https://www.udemy.com/course/langchain)** by **Eden Marco**.
 
 ## What's inside
 
-| File / folder | Description |
-| --- | --- |
+| File / folder                                        | Description                                                                                  |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | [langchain_basics_1.ipynb](langchain_basics_1.ipynb) | LangChain agents from the basics: tools, tool calling, the agent loop, and structured output |
-| [Agents_build/](Agents_build/) | Agent projects (in progress) |
+| [Agents_build/](Agents_build/)                       | Agent projects (in progress)                                                                 |
 
 ### `langchain_basics_1.ipynb`
 
